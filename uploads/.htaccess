@@ -1,0 +1,4 @@
+# Uploaded files are only ever shown, never run as code
+<FilesMatch "\.(?!(pdf|jpg|png)$)[^.]*$">
+    Require all denied
+</FilesMatch>

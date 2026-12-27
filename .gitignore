@@ -1,0 +1,11 @@
+# Certificates uploaded while testing stay on your own computer
+uploads/certificates/*
+!uploads/certificates/sample.pdf
+
+# Files made by editors and operating systems
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.zip
