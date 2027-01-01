@@ -37,19 +37,19 @@ fixmate/
 
 | Feature | File | Owner |
 |---|---|---|
-| F1 Customer account and login | `f01_customer.php`, `login.php` | Member 1 |
-| F2 Service and technician browsing | `f02_browse.php` | Member 1 |
-| F3 Slot booking | `f03_bookings.php` | Member 1 |
-| F4 Reviews and ratings | `f04_reviews.php` | Member 1 |
-| F5 Technician registration and certificates | `f05_technician.php` | Member 2 |
-| F6 Weekly availability | `f06_availability.php` | Member 2 |
-| F7 Job progress tracking | `f07_jobs.php` | Member 2 |
-| F8 Booking history and audit log | `f08_monitor.php` | Member 3 |
-| F9 Payment | `f09_payments.php` | Member 3 |
-| F10 Vouchers and discounts | `f10_offers.php` | Member 3 |
-| F11 Dispute resolution | `f11_disputes.php` | Member 3 |
-| F12 Notifications | `f12_notifications.php` | Member 2 |
-| F13 Earnings dashboard | `f13_earnings.php` | Member 3 |
+| F1 Customer account and login | `f01_customer.php`, `login.php` | 24301400 |
+| F2 Service and technician browsing | `f02_browse.php` | 24301400 |
+| F3 Slot booking | `f03_bookings.php` |  |
+| F4 Reviews and ratings | `f04_reviews.php` | 24301400 |
+| F5 Technician registration and certificates | `f05_technician.php` |  |
+| F6 Weekly availability | `f06_availability.php` | 24301401 |
+| F7 Job progress tracking | `f07_jobs.php` |  |
+| F8 Booking history and audit log | `f08_monitor.php` | 24301402 |
+| F9 Payment | `f09_payments.php` | 24301402 |
+| F10 Vouchers and discounts | `f10_offers.php` |  |
+| F11 Dispute resolution | `f11_disputes.php` | 24301402 |
+| F12 Notifications | `f12_notifications.php` | 24301401 |
+| F13 Earnings dashboard | `f13_earnings.php` | 24301401 |
 
 ## Working together
 
